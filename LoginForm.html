@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Login Form</title>
+   <link rel="stylesheet" href="LoginForm.css">
+</head>
+
+
+<body>
+   
+      <div id="main">
+
+         <div class="box" id="box1">
+            <h1>Login</h1><br><br>
+    <form action=" ">
+            <span>Email:</span><br><input type="text" placeholder="Enter your email" id="emails">
+            
+            <hr />
+            <span>Password: </span><br><input type="password" placeholder="Enter your password" id="pass">
+             
+            <hr />
+</form>
+            <h5><a href="">Forgot password?</a></h5>
+
+            <button id="log" onclick="validate()">Login</button>
+
+            <p>Don't have an account?<a href="">Signup now</a></p>
+
+
+         </div>
+         <div class="box" id="box2"></div>
+
+      </div>
+<script>
+ function validate(){
+
+var email=document.getElementById("emails").value;
+var password=document.getElementById("pass").value;
+/*empty*/
+if(email==""){
+   alert("please enter email");
+   return false;
+}
+
+if(password==""){
+   alert("please enter password");
+}
+
+
+else{
+   alert("login sucessfully");
+}
+/*redirect -- use action */
+
+
+ }
+   
+
+   
+   
+   </script>
+</body>
+
+</html>
